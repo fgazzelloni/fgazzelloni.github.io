@@ -25,13 +25,13 @@ An interactive spatial application exploring Oregon spotted frog observations th
 [Related R package](../rpackages/posts/oregonfrogs/index.qmd)
 :::
 ::: {.portfolio-card}
-![](/images/apps/pathogens.webp){fig-alt="Pathogens 2019 application preview."}
+![](/images/apps/pathogens.webp){fig-alt="Pathogens 2019 app showing Italy’s map and estimated bloodstream infection deaths by pathogen, with uncertainty intervals."}
 
 [2023 · Historical data]{.status-badge}
 
 ### Pathogens 2019
 
-An interactive application for exploring pathogen-related data for 2019. This is a historical analytical example.
+Explore 2019 estimates of deaths and years of life lost by country and infectious syndrome. The chart shows uncertainty intervals, and you can download the selected estimates as a CSV.
 
 [Open app ↗](https://federica-gazzelloni.shinyapps.io/Pathogens2019_Shiny_App/){.book-button target="_blank" rel="noopener"}
 :::
