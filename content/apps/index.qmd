@@ -6,7 +6,7 @@ page-layout: full
 
 Interactive applications from my R programming and analytical work. These earlier projects explore spatial data, health metrics, and language models.
 
-Apps open in a separate tab and may take a moment to start. The previews show their initial screens; older applications may rely on services or packages that have changed since development.
+Apps open in a separate tab and may take a moment to start. The previews show the apps in use; older applications may rely on services or packages that have changed since development.
 
 ## Explore the apps
 
@@ -36,13 +36,13 @@ An interactive application for exploring pathogen-related data for 2019. This is
 [Open app ↗](https://federica-gazzelloni.shinyapps.io/Pathogens2019_Shiny_App/){.book-button target="_blank" rel="noopener"}
 :::
 ::: {.portfolio-card}
-![](/images/apps/word-prediction.webp){fig-alt="Word Prediction application with sentence input and a Predict Next Word button."}
+![](/images/apps/word-prediction.webp){fig-alt="Next word explorer showing five suggestions for “good”, with counts from the training sample."}
 
 [2023 · Language modelling]{.status-badge}
 
 ### Word Prediction
 
-Enter a phrase and request a predicted next word. An earlier natural-language modelling project developed in R.
+Enter an English phrase to see up to five possible next words, how often they occurred in the sample, and which part of your phrase the model matched.
 
 [Open app ↗](https://federica-gazzelloni.shinyapps.io/NLP-Word-Prediction/){.book-button target="_blank" rel="noopener"}
 :::
