@@ -1,0 +1,31 @@
+---
+pagetitle: "Profilo di Federica Gazzelloni"
+navbar: false
+page-navigation: false
+page-layout: article
+lang: it
+description: "Federica Gazzelloni, attuario, statistico, autrice e formatrice."
+format:
+  html:
+    canonical-url: false
+    include-in-header:
+      - text: |
+          <link rel="canonical" href="https://federicagazzelloni.com/it/profilo.html">
+          <link rel="alternate" hreflang="en" href="https://federicagazzelloni.com/about.html">
+          <link rel="alternate" hreflang="it" href="https://federicagazzelloni.com/it/profilo.html">
+          <link rel="alternate" hreflang="x-default" href="https://federicagazzelloni.com/about.html">
+    include-before-body: _nav.html
+---
+
+[English](/about.html){lang="en" hreflang="en"}
+
+# Federica Gazzelloni
+
+Sono **attuario e statistico**. Mi occupo di analisi dei dati, modellazione e ricerca riproducibile, con particolare attenzione alla salute della popolazione.
+
+Ho iniziato il mio percorso in ambito attuariale, lavorando su rischio, assicurazioni e previdenza. Come collaboratrice del Global Burden of Disease Study presso l’Institute for Health Metrics and Evaluation, ho contribuito alla ricerca sulla misurazione del carico di malattia. Ho scritto [Health Metrics and the Spread of Infectious Diseases](/content/books/posts/hmsid/) per accompagnare chi vuole applicare questi metodi a dati reali con R.
+
+Tengo corsi e workshop di analisi dei dati e contribuisco a comunità come R-Ladies Rome e The Carpentries.
+
+[Scopri la consulenza](/it/consulenza.html){.book-button}
+[Consulta le pubblicazioni](/about/papers/){.book-button}

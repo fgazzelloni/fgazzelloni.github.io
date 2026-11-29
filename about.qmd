@@ -36,6 +36,17 @@ about:
       
     - text: "{{< ai google-scholar size=xl >}}"
       href: https://scholar.google.com/citations?hl=en&user=Xes0-r0AAAAJ
+format:
+  html:
+    canonical-url: false
+    include-in-header:
+      - text: |
+          <link rel="canonical" href="https://federicagazzelloni.com/about.html">
+          <link rel="alternate" hreflang="en" href="https://federicagazzelloni.com/about.html">
+          <link rel="alternate" hreflang="it" href="https://federicagazzelloni.com/it/profilo.html">
+          <link rel="alternate" hreflang="x-default" href="https://federicagazzelloni.com/about.html">
 ---
+
+[Italiano](/it/profilo.html){lang="it" hreflang="it"}
 
 {{< include about/profile/_profile-body.qmd >}}

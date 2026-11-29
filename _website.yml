@@ -63,6 +63,8 @@ website:
       - text: "About"
         href: about.qmd
     right:
+      - text: '<span lang="it">Italiano</span>'
+        href: it/index.qmd
       - text: '<img src="/images/datametricus-logo.png" class="datametricus-nav-logo" alt="" /> DataMetricus ↗'
         href: "https://datametricus.com/"
         aria-label: "DataMetricus — consulting and training (external website)"

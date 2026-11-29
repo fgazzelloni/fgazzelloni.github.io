@@ -649,3 +649,8 @@ main.content {
   .navbar .navbar-brand-container { margin-inline: 0 !important; }
   .navbar-brand-container .navbar-brand { margin-right: 0.25rem; }
 }
+
+/* The Italian pages introduce the book in their own language. */
+html[lang="it"] #quarto-announcement {
+  display: none;
+}

@@ -1,17 +1,29 @@
 ---
 title: "DataMetricus Consultancy"
-description: "Statistical and actuarial consultancy, health metrics, reproducible research, quantitative training, and AI workflow automation through DataMetricus."
+description: "Data analysis across sectors, with a focus on health data. Reproducible dashboards, websites, reports, systematic reviews and meta-analyses through DataMetricus."
 page-layout: article
+format:
+  html:
+    canonical-url: false
+    include-in-header:
+      - text: |
+          <link rel="canonical" href="https://federicagazzelloni.com/consultancy.html">
+          <link rel="alternate" hreflang="en" href="https://federicagazzelloni.com/consultancy.html">
+          <link rel="alternate" hreflang="it" href="https://federicagazzelloni.com/it/consulenza.html">
+          <link rel="alternate" hreflang="x-default" href="https://federicagazzelloni.com/consultancy.html">
 ---
 
-I offer quantitative consultancy and training through **DataMetricus**, bringing together actuarial methods, statistics, health metrics, and reproducible research in R and Python.
+I’m Federica Gazzelloni, an actuary and statistician. Through **DataMetricus**, we use data to answer questions across sectors, with a focus on health data.
 
-## How I can help
+[Italiano](/it/consulenza.html){lang="it" hreflang="it"}
 
-- **Statistical and actuarial modelling:** develop and review analytical methods, assumptions, and results.
-- **Health metrics:** work with population health indicators, mortality, and disease burden.
-- **Reproducible research:** connect data preparation, analysis, visualisation, and reporting in documented workflows.
-- **Training:** help analysts and research teams build practical skills in R, Python, and reproducible methods.
+## How can we help?
+
+- **Data analysis and modelling.** We check data quality, explore patterns, estimate uncertainty and build or review statistical and actuarial models.
+- **Health data.** We analyse population health indicators, mortality, morbidity, survival and disease burden.
+- **Dashboards, websites and complete analysis reports.** We build each deliverable with documented code and methods so the results can be checked and reproduced.
+- **Studies and evidence synthesis.** We conduct and publish studies, carry out systematic reviews and use meta-analysis when the evidence can be pooled meaningfully.
+- **Training.** We help teams build practical skills in R, Python and reproducible methods.
 
 ## AI and workflow automation
 

@@ -4,6 +4,7 @@ project:
   render:
     - "*.qmd"
     - "about/**/*.qmd"
+    - "it/*.qmd"
     - "content/**/*.qmd"
   resources:
     - data/news.json

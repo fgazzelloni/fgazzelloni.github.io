@@ -1,0 +1,45 @@
+---
+pagetitle: "Analisi dei dati, salute e consulenza attuariale"
+navbar: false
+page-navigation: false
+page-layout: article
+lang: it
+description: "Federica Gazzelloni, attuario e statistico. Analisi dei dati in diversi settori, con particolare attenzione ai dati sanitari."
+format:
+  html:
+    canonical-url: false
+    include-in-header:
+      - text: |
+          <link rel="canonical" href="https://federicagazzelloni.com/it/">
+          <link rel="alternate" hreflang="en" href="https://federicagazzelloni.com/">
+          <link rel="alternate" hreflang="it" href="https://federicagazzelloni.com/it/">
+          <link rel="alternate" hreflang="x-default" href="https://federicagazzelloni.com/">
+    include-before-body: _nav.html
+---
+
+[English](/){lang="en" hreflang="en"}
+
+# Usare i dati per rispondere a domande concrete
+
+Sono Federica Gazzelloni, attuario e statistico. Con DataMetricus lavoro con dati di diversi settori, con particolare attenzione ai dati sanitari. Mi occupo anche di ricerca, scrittura e formazione.
+
+[Come possiamo aiutarti?](#come-possiamo-aiutarti){.book-button .book-button--primary}
+[Leggi il mio profilo](/it/profilo.html){.book-button}
+
+## Come possiamo aiutarti? {#come-possiamo-aiutarti}
+
+Raccontaci cosa vuoi capire, misurare o decidere. Possiamo controllare e analizzare i tuoi dati, costruire o rivedere un modello oppure fare il punto sulle evidenze disponibili. Realizziamo dashboard, siti web e report completi di analisi, con codice e metodi documentati per riprodurre i risultati.
+
+[Scopri i servizi di consulenza](/it/consulenza.html){.book-button .book-button--primary}
+[Parliamo del tuo progetto](https://datametricus.com/it/contatti.html){.book-button}
+
+## Libri e ricerca
+
+- [Health Metrics and the Spread of Infectious Diseases](/content/books/posts/hmsid/) illustra come misurare la salute della popolazione e analizzare dati sanitari con R. Il libro è in inglese.
+- [MASTA](/content/books/posts/masta/) è un progetto di libro scritto con Sarah Cuschieri sui metodi per studiare la mortalità quando più cause contribuiscono a un decesso. La pagina del progetto è in inglese.
+- [CP2 — Actuarial Modelling](/content/books/posts/cp2/) raccoglie informazioni sul libro e sulle risorse per la prova attuariale CP2. La pagina è in inglese.
+- [Pubblicazioni scientifiche](/about/papers/) e [Notes on Data and Learning](/content/newsletter/) raccolgono studi e riflessioni su dati, modelli e metodi. La newsletter è in inglese.
+
+## Strumenti e formazione
+
+Esplora [workshop e materiali](/about/workshops/), [visualizzazioni](/content/blog/posts/dataviz/), [pacchetti R](/content/rpackages/) e [app interattive](/content/apps/). Le pagine del catalogo sono in inglese.

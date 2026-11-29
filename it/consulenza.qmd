@@ -1,0 +1,43 @@
+---
+pagetitle: "Consulenza DataMetricus"
+navbar: false
+page-navigation: false
+page-layout: article
+lang: it
+description: "Analisi dei dati, dati sanitari, dashboard, siti web e report riproducibili, studi, revisioni sistematiche e meta-analisi."
+format:
+  html:
+    canonical-url: false
+    include-in-header:
+      - text: |
+          <link rel="canonical" href="https://federicagazzelloni.com/it/consulenza.html">
+          <link rel="alternate" hreflang="en" href="https://federicagazzelloni.com/consultancy.html">
+          <link rel="alternate" hreflang="it" href="https://federicagazzelloni.com/it/consulenza.html">
+          <link rel="alternate" hreflang="x-default" href="https://federicagazzelloni.com/consultancy.html">
+    include-before-body: _nav.html
+---
+
+[English](/consultancy.html){lang="en" hreflang="en"}
+
+# Consulenza DataMetricus
+
+Sono Federica Gazzelloni, attuario e statistico. Con **DataMetricus** usiamo i dati per rispondere a domande in diversi settori, con particolare attenzione ai dati sanitari.
+
+## Come possiamo aiutarti?
+
+- **Analisi dei dati e modelli.** Controlliamo la qualità dei dati, cerchiamo regolarità, stimiamo l’incertezza e sviluppiamo o rivediamo modelli statistici e attuariali.
+- **Dati sanitari.** Analizziamo indicatori di salute della popolazione, mortalità, morbilità, sopravvivenza e carico di malattia.
+- **Dashboard, siti web e report completi di analisi.** Documentiamo codice, metodi e passaggi dai dati ai risultati, così puoi verificarli e riprodurli.
+- **Studi e sintesi delle evidenze.** Conduciamo e pubblichiamo studi, realizziamo revisioni sistematiche e applichiamo la meta-analisi quando è possibile combinare gli studi in modo appropriato.
+- **Formazione.** Aiutiamo i gruppi di lavoro a usare R, Python e metodi riproducibili.
+
+## Automazione dei flussi di lavoro
+
+Automatizziamo attività ricorrenti e documentiamo i passaggi per ripeterli e controllarli. Quando usiamo l’IA per organizzare informazioni o preparare una prima bozza, verifichiamo il risultato.
+
+## Parliamo del tuo progetto
+
+Per iniziare, raccontaci qual è la tua domanda, quali dati puoi usare e in che forma ti servono i risultati.
+
+[Scopri i servizi di DataMetricus](https://datametricus.com/it/servizi.html){.book-button}
+[Contatta DataMetricus](https://datametricus.com/it/contatti.html){.book-button .book-button--primary}

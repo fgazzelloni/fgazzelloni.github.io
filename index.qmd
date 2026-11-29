@@ -1,6 +1,6 @@
 ---
-pagetitle: "Health Metrics, Actuarial Science and R"
-description: "Federica Gazzelloni shares health metrics, infectious disease analytics, R workflows, AI automation, actuarial science, books, podcasts, and teaching resources."
+pagetitle: "Data Analysis, Health Data and Actuarial Consulting"
+description: "Federica Gazzelloni, actuary and statistician. Data analysis across sectors, with a focus on health data, plus books, research and training."
 listing:
   id: recent-work
   contents:
@@ -23,6 +23,15 @@ listing:
 page-layout: article
 toc: false
 title-block-banner: false
+format:
+  html:
+    canonical-url: false
+    include-in-header:
+      - text: |
+          <link rel="canonical" href="https://federicagazzelloni.com/">
+          <link rel="alternate" hreflang="en" href="https://federicagazzelloni.com/">
+          <link rel="alternate" hreflang="it" href="https://federicagazzelloni.com/it/">
+          <link rel="alternate" hreflang="x-default" href="https://federicagazzelloni.com/">
 ---
 
 ::: {.page-full}
@@ -37,18 +46,18 @@ title-block-banner: false
 <section class="landing-hero" aria-labelledby="landing-title">
   <div class="landing-hero__content">
     <p class="landing-kicker">Actuarial science · health metrics · reproducible research</p>
-    <h1 id="landing-title">AI-Augmented Analytics for Health, Risk, and Decision-Making</h1>
+    <h1 id="landing-title">Using data to answer practical questions</h1>
     <p class="landing-lede">
-      I design analytical workflows that combine AI, statistics, R, and health metrics to turn complex data into practical decisions.
+      I’m Federica Gazzelloni, an actuary and statistician. Through DataMetricus, I work with data across sectors, with a focus on health data.
     </p>
     <div class="landing-actions" aria-label="Primary homepage actions">
-      <a href="content/books/" class="landing-button landing-button--primary">Explore Books</a>
+      <a href="#how-can-we-help" class="landing-button landing-button--primary">How can we help?</a>
+      <a href="content/books/" class="landing-button">Explore Books</a>
       <a href="content/apps/" class="landing-button">Try the Apps</a>
       <a href="about/workshops/" class="landing-button">Workshops &amp; Talks</a>
     </div>
     <p class="landing-consulting">
-      <a href="consultancy.html">Consultancy <span aria-hidden="true">↗</span></a>
-      <span>Consulting and training through DataMetricus.</span>
+      <a href="/it/" lang="it" hreflang="it">Italiano</a>
     </p>
   </div>
 
@@ -71,6 +80,13 @@ title-block-banner: false
 ```
 
 :::
+
+## How can we help? {#how-can-we-help}
+
+Tell us what you need to understand, measure or decide. We can check and analyse your data, build or review a model, or bring together the evidence from existing studies. We develop reproducible dashboards, websites and complete analysis reports so others can follow how the results were produced.
+
+[Explore consulting services](consultancy.qmd){.book-button .book-button--primary}
+[Discuss a project](https://datametricus.com/contact.html){.book-button}
 
 ```{=html}
 <section class="book-feature" aria-labelledby="featured-book-title">
@@ -115,11 +131,9 @@ Forthcoming book and supporting materials through ACTEX. Access will require sig
 
 [Explore all books and resources](content/books/index.qmd){.home-text-link}
 
-## Tools, teaching, and consultancy
+## Tools and teaching
 
 Explore my [data visualisation portfolio](content/blog/posts/dataviz/), [R packages](content/rpackages/), and [Shiny apps](content/apps/). Learn with [workshops and recorded materials](about/workshops/) or [statistics notes in R](content/blog/posts/stats/).
-
-For statistical modelling, health metrics, reproducible research, and AI workflow automation, read about [DataMetricus consultancy](consultancy.qmd).
 
 ::: {.column-page}
 ::: {.home-lower}
