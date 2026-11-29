@@ -732,7 +732,7 @@
     "href": "content/apps/index.html#explore-the-apps",
     "title": "Shiny Apps",
     "section": "Explore the apps",
-    "text": "Explore the apps\n\n\n\n2023 · R Shiny example\n\nOregon Frogs\nAn interactive spatial application exploring Oregon spotted frog observations through habitat and scenario filters.\nOpen app ↗\nRelated R package\n\n\n\n\n2023 · Historical data\n\nPathogens 2019\nAn interactive application for exploring pathogen-related data for 2019. This is a historical analytical example.\nOpen app ↗\n\n\n\n\n2023 · Language modelling\n\nWord Prediction\nEnter an English phrase to see up to five possible next words, how often they occurred in the sample, and which part of your phrase the model matched.\nOpen app ↗"
+    "text": "Explore the apps\n\n\n\n2023 · R Shiny example\n\nOregon Frogs\nAn interactive spatial application exploring Oregon spotted frog observations through habitat and scenario filters.\nOpen app ↗\nRelated R package\n\n\n\n\n2023 · Historical data\n\nPathogens 2019\nExplore 2019 estimates of deaths and years of life lost by country and infectious syndrome. The chart shows uncertainty intervals, and you can download the selected estimates as a CSV.\nOpen app ↗\n\n\n\n\n2023 · Language modelling\n\nWord Prediction\nEnter an English phrase to see up to five possible next words, how often they occurred in the sample, and which part of your phrase the model matched.\nOpen app ↗"
   },
   {
     "objectID": "content/apps/index.html#historical-applications",
