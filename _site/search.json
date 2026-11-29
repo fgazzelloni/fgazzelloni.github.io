@@ -723,21 +723,21 @@
   {
     "objectID": "content/apps/index.html",
     "href": "content/apps/index.html",
-    "title": "Shiny Apps",
+    "title": "Interactive Apps",
     "section": "",
-    "text": "Interactive applications from my R programming and analytical work. These earlier projects explore spatial data, health metrics, and language models.\nApps open in a separate tab and may take a moment to start. The previews show the apps in use; older applications may rely on services or packages that have changed since development."
+    "text": "Explore mortality data, spatial observations and language models through my interactive projects.\nHosted Shiny apps open in a separate tab and may take a moment to start."
   },
   {
     "objectID": "content/apps/index.html#explore-the-apps",
     "href": "content/apps/index.html#explore-the-apps",
-    "title": "Shiny Apps",
+    "title": "Interactive Apps",
     "section": "Explore the apps",
-    "text": "Explore the apps\n\n\n\n2023 · R Shiny example\n\nOregon Frogs\nAn interactive spatial application exploring Oregon spotted frog observations through habitat and scenario filters.\nOpen app ↗\nRelated R package\n\n\n\n\n2023 · Historical data\n\nPathogens 2019\nExplore 2019 estimates of deaths and years of life lost by country and infectious syndrome. The chart shows uncertainty intervals, and you can download the selected estimates as a CSV.\nOpen app ↗\n\n\n\n\n2023 · Language modelling\n\nWord Prediction\nEnter an English phrase to see up to five possible next words, how often they occurred in the sample, and which part of your phrase the model matched.\nOpen app ↗"
+    "text": "Explore the apps\n\n\n\nMASTA companion\n\nHow a death gets counted\nCompare two ways of counting deaths involving COVID-19 across places and reporting years using provisional CDC/NCHS data.\nOpen app\nAbout MASTA\n\n\n\n\n2023 · R Shiny example\n\nOregon Frogs\nAn interactive spatial application exploring Oregon spotted frog observations through habitat and scenario filters.\nOpen app ↗\nRelated R package\n\n\n\n\n2023 · Historical data\n\nPathogens 2019\nExplore 2019 estimates of deaths and years of life lost by country and infectious syndrome. The chart shows uncertainty intervals, and you can download the selected estimates as a CSV.\nOpen app ↗\n\n\n\n\n2023 · Language modelling\n\nWord Prediction\nEnter an English phrase to see up to five possible next words, how often they occurred in the sample, and which part of your phrase the model matched.\nOpen app ↗"
   },
   {
     "objectID": "content/apps/index.html#historical-applications",
     "href": "content/apps/index.html#historical-applications",
-    "title": "Shiny Apps",
+    "title": "Interactive Apps",
     "section": "Historical applications",
     "text": "Historical applications\nThese projects document earlier analytical work. They should not be used as a source of current public health information.\n\nCOVID-19 Dashboard (2020): open the historical app ↗. Data currency and current functionality have not been verified.\nCOVID-19 Analytics (2020) — archived.\nItaly COVID-19 Map (2021) — archived.\nCorporate Reputation (2022) — archived.\nDynamic Panel Example (2021) — archived.\nRandom (2020) — archived.\n\nArchived applications are listed as part of the development record and have no launch button."
   },
@@ -1132,6 +1132,13 @@
     "title": "MASTA — Mortality Analytics",
     "section": "The question behind the book",
     "text": "The question behind the book\nHow can we study mortality when several causes contribute to a death? MASTA explores statistical methods for multi-cause attribution and the interpretation of mortality data.\nThe project connects mortality analysis with questions about how deaths are recorded, how causes relate to one another, and what statistical methods can help us understand those relationships."
+  },
+  {
+    "objectID": "content/books/posts/masta/index.html#try-the-companion-app",
+    "href": "content/books/posts/masta/index.html#try-the-companion-app",
+    "title": "MASTA — Mortality Analytics",
+    "section": "Try the companion app",
+    "text": "Try the companion app\nHow a death gets counted explores two ways of counting deaths involving COVID-19. Choose a place and reporting year to compare certificates where COVID-19 was the underlying cause with all certificates that mention it. The app uses provisional CDC/NCHS counts from a fixed 2023 release.\nOpen the MASTA explorer Browse interactive apps"
   },
   {
     "objectID": "content/books/posts/masta/index.html#current-stage",

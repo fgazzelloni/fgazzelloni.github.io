@@ -11,6 +11,7 @@ project:
     - scripts/running-text.js
     - scripts/news.js
     - scripts/news.css
+    - content/books/posts/masta/cause-explorer.html
   post-render:
     - scripts/normalize-sitemap.R
     - python3 scripts/render-news.py

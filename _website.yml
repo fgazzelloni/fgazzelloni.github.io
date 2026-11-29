@@ -38,7 +38,7 @@ website:
             href: content/blog/posts/dataviz/index.qmd
           - text: "R Packages"
             href: content/rpackages/index.qmd
-          - text: "Shiny Apps"
+          - text: "Interactive Apps"
             href: content/apps/index.qmd
       - text: "Books"
         menu:

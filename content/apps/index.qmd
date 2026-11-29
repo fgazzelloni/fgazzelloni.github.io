@@ -1,18 +1,31 @@
 ---
-title: "Shiny Apps"
-description: "Interactive R Shiny projects by Federica Gazzelloni: Oregon Frogs, pathogen data, word prediction, and historical COVID-19 applications."
+title: "Interactive Apps"
+description: "Interactive projects by Federica Gazzelloni, including the MASTA mortality explorer, Oregon Frogs, Pathogens 2019 and Word Prediction."
 page-layout: full
 ---
 
-Interactive applications from my R programming and analytical work. These earlier projects explore spatial data, health metrics, and language models.
+Explore mortality data, spatial observations and language models through my interactive projects.
 
-Apps open in a separate tab and may take a moment to start. The previews show the apps in use; older applications may rely on services or packages that have changed since development.
+Hosted Shiny apps open in a separate tab and may take a moment to start.
 
 ## Explore the apps
 
 ::: {.portfolio-grid}
 ::: {.portfolio-card}
-![](/images/apps/oregon-frogs.webp){fig-alt="Oregon Frogs application with habitat, sex, and water filters."}
+![](/images/apps/masta-cause-explorer.webp){fig-alt="The MASTA explorer compares U.S. COVID-19 death counts for 2021 by underlying cause and any mention."}
+
+[MASTA companion]{.status-badge}
+
+### How a death gets counted
+
+Compare two ways of counting deaths involving COVID-19 across places and reporting years using provisional CDC/NCHS data.
+
+[Open app](../books/posts/masta/cause-explorer.html){.book-button}
+
+[About MASTA](../books/posts/masta/index.qmd)
+:::
+::: {.portfolio-card}
+![](/images/apps/oregon-frogs.webp){fig-alt="Oregon Frogs in its original orange and green design, showing habitat, sex and water filters beside the map and plot."}
 
 [2023 · R Shiny example]{.status-badge}
 
