@@ -357,11 +357,11 @@
     "text": "HMSID\nHealth Metrics and the Spread of Infectious Diseases\nHealth metrics, machine learning, and spatial modelling with R. Find the book, code and data, podcasts, and video recordings in one place.\nBook & resources"
   },
   {
-    "objectID": "content/books/index.html#cp2",
-    "href": "content/books/index.html#cp2",
+    "objectID": "content/books/index.html#mastering-cp2-a-comprehensive-guide",
+    "href": "content/books/index.html#mastering-cp2-a-comprehensive-guide",
     "title": "Books & Resources",
-    "section": "CP2",
-    "text": "CP2\nActuarial modelling and supporting materials\nForthcoming through ACTEX. Access will require sign-up and purchase; visit Actuarial University for availability updates.\nCP2 & ACTEX access"
+    "section": "Mastering CP2: A Comprehensive Guide",
+    "text": "Mastering CP2: A Comprehensive Guide\nActuarial modelling and supporting materials\nPublished through ACTEX. Access will require sign-up and purchase; visit Actuarial University for availability updates.\nCP2 & ACTEX access"
   },
   {
     "objectID": "content/books/index.html#masta",
@@ -1087,16 +1087,9 @@
   {
     "objectID": "content/books/posts/cp2/index.html",
     "href": "content/books/posts/cp2/index.html",
-    "title": "CP2 — Actuarial Modelling",
+    "title": "Mastering CP2: A Comprehensive Guide",
     "section": "",
-    "text": "Forthcoming · ACTEX\nMy CP2 book and supporting materials focus on actuarial modelling and communicating analytical work."
-  },
-  {
-    "objectID": "content/books/posts/cp2/index.html#forthcoming-release",
-    "href": "content/books/posts/cp2/index.html#forthcoming-release",
-    "title": "CP2 — Actuarial Modelling",
-    "section": "Forthcoming release",
-    "text": "Forthcoming release\nThe CP2 book is still to be released. It will be available through ACTEX; access to the book and supporting materials will require sign-up and purchase. These materials will not be provided as free downloads on this website.\nVisit Actuarial University ↗\nVisit Actuarial University for updates on availability and access.\nExplore all books"
+    "text": "First edition · ACTEX Learning · 2026\n    Mastering CP2: A Comprehensive Guide\n    A practical study manual for students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam. It covers both exam papers and helps students develop a repeatable approach to building and reviewing Excel models, documenting their work and communicating results clearly under exam conditions.\n    \n      View Sample\n      Buy the printed edition.\n  \n\nI wrote this manual to help IFoA students develop a repeatable approach to both CP2 papers. For Paper 1, it follows the work from reading the brief and preparing the data to building and checking an Excel model and documenting it in an audit trail. For Paper 2, it shows how to review an existing model, understand what drives the results and explain the findings clearly to a senior actuary under exam conditions.\n\nWhat you will learn\nBuild and check an Excel model, document your work in an audit trail and explain your results clearly. The manual covers both CP2 papers, from preparing data and building a model in Paper 1 to reviewing an existing model and writing a summary for a senior actuary in Paper 2.\n\n\nWho it is for\nActuarial students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam who want a repeatable way to approach both papers under exam conditions.\n\n\nCode and data\nThe exercises use Excel workbooks, practice datasets and spreadsheet formulas. You can follow the calculations, trace how the inputs affect the results and practise adding checks to your own models.\nVisit Actuarial University ↗\nVisit Actuarial University for updates on availability and access.\nExplore all books\n\n\n\n\n Back to top"
   },
   {
     "objectID": "content/books/posts/hmsid/posts/012026/index.html",
@@ -1348,14 +1341,14 @@
     "href": "index.html#how-can-we-help",
     "title": "Using data to answer practical questions",
     "section": "How can we help?",
-    "text": "How can we help?\nTell us what you need to understand, measure or decide. We can check and analyse your data, build or review a model, or bring together the evidence from existing studies. We develop reproducible dashboards, websites and complete analysis reports so others can follow how the results were produced.\nExplore consulting services Discuss a project\n\n  \n    \n  \n  \n    Featured book · CRC Press · 2025\n    Health Metrics and the Spread of Infectious Diseases\n    Learn to calculate health metrics, apply machine learning, and explore spatial patterns with practical R examples.\n    \n      Read online — free\n      About the book & resources\n    \n    Available in print from Routledge. Read about the writing journey."
+    "text": "How can we help?\nTell us what you need to understand, measure or decide. We can check and analyse your data, build or review a model, or bring together the evidence from existing studies. We develop reproducible dashboards, websites and complete analysis reports so others can follow how the results were produced.\nExplore consulting services Discuss a project\n\n  \n    \n  \n  \n    Featured book · CRC Press · 2025\n    Health Metrics and the Spread of Infectious Diseases\n    Learn to calculate health metrics, apply machine learning, and explore spatial patterns with practical R examples.\n    \n      Read online — free\n      About the book & resources\n    \n    Available in print from Routledge. Read about the writing journey.\n  \n\n\n  \n  \n    First edition · ACTEX Learning · 2026\n    Mastering CP2: A Comprehensive Guide\n    A practical study manual for students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam. It covers both exam papers and helps students develop a repeatable approach to building and reviewing Excel models, documenting their work and communicating results clearly under exam conditions.\n    \n      View Sample\n      About the book & resources."
   },
   {
     "objectID": "index.html#books-in-progress-and-further-reading",
     "href": "index.html#books-in-progress-and-further-reading",
     "title": "Using data to answer practical questions",
     "section": "Books in progress and further reading",
-    "text": "Books in progress and further reading\n\n\nBook in progress\n\nMASTA — Mortality Analytics\nStatistical Methods for Multi-Cause Attribution, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?\nExplore MASTA\n\n\n\nForthcoming · ACTEX\n\nCP2 — Actuarial Modelling\nForthcoming book and supporting materials through ACTEX. Access will require sign-up and purchase.\nCP2 access details\n\n\n\nExplore all books and resources"
+    "text": "Books in progress and further reading\n\n\nBook in progress\n\nMASTA — Mortality Analytics\nStatistical Methods for Multi-Cause Attribution, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?\nExplore MASTA\n\n\n\nExplore all books and resources"
   },
   {
     "objectID": "index.html#tools-and-teaching",
