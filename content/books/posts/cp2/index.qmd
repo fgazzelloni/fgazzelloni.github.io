@@ -1,16 +1,41 @@
 ---
-title: "CP2 — Actuarial Modelling"
-description: "CP2 book and supporting study materials by Federica Gazzelloni, forthcoming through ACTEX."
+title: "Mastering CP2: A Comprehensive Guide"
+description: "A practical study manual for students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam by Federica Gazzelloni, published through ACTEX."
+image: /images/cp2book_cover.png
 page-layout: article
+title-block-banner: true
+page-navigation: true
+back-to-top-navigation: true
+image-alt: "CP2 Manual description"
 ---
 
-[Forthcoming · ACTEX]{.status-badge}
+```{=html}
+<section class="book-feature" aria-label="About the book">
+  <img class="book-feature__cover" src="/images/cp2book_cover.webp" width="380" height="520" alt="Cover of CP2 by Federica Gazzelloni" />
+  <div>
+    <p class="book-feature__eyebrow">First edition · ACTEX Learning · 2026</p>
+    <h2 id="featured-book-title">Mastering CP2: A Comprehensive Guide</h2>
+    <p>A practical study manual for students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam. It covers both exam papers and helps students develop a repeatable approach to building and reviewing Excel models, documenting their work and communicating results clearly under exam conditions.</p>
+    <div class="book-actions" aria-label="Read or buy the book">
+      <a class="book-button book-button--primary" href="https://www.actexlearning.com/exams/cp2/study-manual">View Sample</a>
+      <a class="book-button" href="https://www.actexlearning.com/exams/cp2/study-manual">Buy the printed edition</a>.</p>
+  </div>
+</section>
+```
 
-My CP2 book and supporting materials focus on actuarial modelling and communicating analytical work.
+I wrote this manual to help IFoA students develop a repeatable approach to both CP2 papers. For Paper 1, it follows the work from reading the brief and preparing the data to building and checking an Excel model and documenting it in an audit trail. For Paper 2, it shows how to review an existing model, understand what drives the results and explain the findings clearly to a senior actuary under exam conditions.
 
-## Forthcoming release
+### What you will learn
 
-The CP2 book is **still to be released**. It will be available through ACTEX; access to the book and supporting materials will require sign-up and purchase. These materials will not be provided as free downloads on this website.
+Build and check an Excel model, document your work in an audit trail and explain your results clearly. The manual covers both CP2 papers, from preparing data and building a model in Paper 1 to reviewing an existing model and writing a summary for a senior actuary in Paper 2.
+
+### Who it is for
+
+Actuarial students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam who want a repeatable way to approach both papers under exam conditions.
+
+### Code and data
+
+The exercises use Excel workbooks, practice datasets and spreadsheet formulas. You can follow the calculations, trace how the inputs affect the results and practise adding checks to your own models.
 
 [Visit Actuarial University ↗](https://actuarialuniversity.com/){.book-button}
 

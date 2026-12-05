@@ -19,13 +19,13 @@ Health metrics, machine learning, and spatial modelling with R. Find the book, c
 [Book & resources](posts/hmsid/index.qmd){.book-button}
 :::
 ::: {.portfolio-card}
-[Forthcoming · ACTEX]{.status-badge}
+[Published · First edition · ACTEX]{.status-badge}
 
-## CP2
+## Mastering CP2: A Comprehensive Guide
 
 **Actuarial modelling and supporting materials**
 
-Forthcoming through ACTEX. Access will require sign-up and purchase; visit Actuarial University for availability updates.
+Published through ACTEX. Access will require sign-up and purchase; visit Actuarial University for availability updates.
 
 [CP2 & ACTEX access](posts/cp2/index.qmd){.book-button}
 :::

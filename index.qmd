@@ -105,6 +105,19 @@ Tell us what you need to understand, measure or decide. We can check and analyse
   </div>
 </section>
 ```
+```{=html}
+<section class="book-feature" aria-label="About the book">
+  <img class="book-feature__cover" src="/images/cp2book_cover.webp" width="380" height="520" alt="Cover of CP2 by Federica Gazzelloni" />
+  <div>
+    <p class="book-feature__eyebrow">First edition · ACTEX Learning · 2026</p>
+    <h2 id="featured-book-title">Mastering CP2: A Comprehensive Guide</h2>
+    <p>A practical study manual for students preparing for the Institute and Faculty of Actuaries’ CP2 Modelling Practice exam. It covers both exam papers and helps students develop a repeatable approach to building and reviewing Excel models, documenting their work and communicating results clearly under exam conditions.</p>
+    <div class="book-actions" aria-label="Read or buy the book">
+      <a class="book-button book-button--primary" href="https://www.actexlearning.com/exams/cp2/study-manual">View Sample</a>
+      <a class="book-button" href="content/books/posts/cp2/">About the book &amp; resources</a>.</p>
+  </div>
+</section>
+```
 
 ## Books in progress and further reading
 
@@ -117,15 +130,6 @@ Tell us what you need to understand, measure or decide. We can check and analyse
 *Statistical Methods for Multi-Cause Attribution*, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?
 
 [Explore MASTA](content/books/posts/masta/index.qmd){.book-button}
-:::
-::: {.portfolio-card}
-[Forthcoming · ACTEX]{.status-badge}
-
-### CP2 — Actuarial Modelling
-
-Forthcoming book and supporting materials through ACTEX. Access will require sign-up and purchase.
-
-[CP2 access details](content/books/posts/cp2/index.qmd){.book-button}
 :::
 :::
 
