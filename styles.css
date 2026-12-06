@@ -16,7 +16,16 @@
   border-radius: 8px;
 }
 
-.book-feature__cover { width: 100%; max-width: 190px; height: auto; }
+.book-feature__cover {
+  width: 100%;
+  max-width: 190px;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+  background: white;
+  border: 1px solid #dce3e8;
+  border-radius: 5px;
+}
 .book-feature h2 { margin-top: 0; font-size: 1.65rem; }
 .book-feature__eyebrow { font-size: 0.85rem; font-weight: 700; }
 .book-feature__note { margin: 1rem 0 0; font-size: 0.9rem; }
@@ -618,7 +627,8 @@ main.content {
 .portfolio-card { min-width: 0; padding: 1.5rem; background: #f3f6f8; border: 1px solid #dce3e8; border-radius: 10px; color: #263043; }
 .portfolio-card h2, .portfolio-card h3 { margin-top: 1rem; border: 0; padding: 0; color: #263043; }
 .portfolio-card p { overflow-wrap: anywhere; }
-.portfolio-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; margin-bottom: 1rem; border-radius: 5px; background: white; }
+.portfolio-card img { display: block; width: 100%; height: auto; object-fit: contain; margin-bottom: 1rem; border-radius: 5px; }
+.portfolio-card img:not(.book-feature__cover) { aspect-ratio: 16 / 10; background: white; }
 .status-badge { display: inline-block; padding: 0.3rem 0.65rem; border: 1px solid #b6c9cf; border-radius: 4px; background: #e3edf0; color: #264e60; font-size: 0.8rem; font-weight: 700; }
 .newsletter-nav { display: inline-block; border-left: 4px solid #ff6719; padding-left: 0.65rem; color: #ff6719; font-weight: 700; }
 .newsletter-button { background: #ff6719; color: #20252c; border-color: #ff6719; }
