@@ -1117,7 +1117,7 @@
     "href": "content/books/posts/masta/index.html",
     "title": "MASTA — Mortality Analytics",
     "section": "",
-    "text": "Book in progress\nMortality Analytics: Statistical Methods for Multi-Cause Attribution is a book project by Federica Gazzelloni and Sarah Cuschieri."
+    "text": "Book in progress\n    Mortality Analytics: Statistical Methods for Multi-Cause Attribution is a book project by Federica Gazzelloni and Sarah Cuschieri."
   },
   {
     "objectID": "content/books/posts/masta/index.html#the-question-behind-the-book",
@@ -1125,6 +1125,20 @@
     "title": "MASTA — Mortality Analytics",
     "section": "The question behind the book",
     "text": "The question behind the book\nHow can we study mortality when several causes contribute to a death? MASTA explores statistical methods for multi-cause attribution and the interpretation of mortality data.\nThe project connects mortality analysis with questions about how deaths are recorded, how causes relate to one another, and what statistical methods can help us understand those relationships."
+  },
+  {
+    "objectID": "content/books/posts/masta/index.html#how-we-build-the-book",
+    "href": "content/books/posts/masta/index.html#how-we-build-the-book",
+    "title": "MASTA — Mortality Analytics",
+    "section": "How we build the book",
+    "text": "How we build the book\nWe start with a question about how deaths are recorded or counted. As we develop a chapter, we trace the path from the original source to the table or figure the reader sees.\n\nDevelop the question. We use Obsidian to collect reading notes, connect ideas across chapters and develop the manuscript outline.\nCheck the evidence. We read the original papers and data documentation and use Zotero to organise references and cite them in the book. A related systematic review follows its own protocol.\nBuild and check examples. We use R and Python to prepare data, run analyses and make tables and figures. Codex assists with drafting, coding and checks. We review the output against the sources.\nAssemble the manuscript. We use Quarto to bring the chapters, references and figures together. Git and GitHub help us track changes as the book develops."
+  },
+  {
+    "objectID": "content/books/posts/masta/index.html#how-we-organise-and-check-the-data",
+    "href": "content/books/posts/masta/index.html#how-we-organise-and-check-the-data",
+    "title": "MASTA — Mortality Analytics",
+    "section": "How we organise and check the data",
+    "text": "How we organise and check the data\nWe use a private, versioned dataset repository on Hugging Face for our working catalogue. It connects source records, links to original materials, and copies of selected supplements and tables. This lets us trace a table back to its source, identify the version an example used and check the conditions for reuse. Hugging Face dataset repositories\nFor selected worked examples, we use Bitol’s Open Data Contract Standard to describe the input in a form that people can read and code can check. A table of death counts, for example, might have columns for year, age group and recorded cause. The data contract records what those columns mean, how missing values are represented and which fields identify each row. Our scripts check those rules before running the example. Bitol’s Open Data Contract Standard"
   },
   {
     "objectID": "content/books/posts/masta/index.html#try-the-companion-app",
@@ -1348,7 +1362,7 @@
     "href": "index.html#books-in-progress-and-further-reading",
     "title": "Using data to answer practical questions",
     "section": "Books in progress and further reading",
-    "text": "Books in progress and further reading\n\n\nBook in progress\n\nMASTA — Mortality Analytics\nStatistical Methods for Multi-Cause Attribution, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?\nExplore MASTA\n\n\n\nExplore all books and resources"
+    "text": "Books in progress and further reading\n\n  \n  \n    Book in progress\n    MASTA — Mortality Analytics\n    Statistical Methods for Multi-Cause Attribution, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?\n    Explore MASTA\n  \n\nExplore all books and resources"
   },
   {
     "objectID": "index.html#tools-and-teaching",

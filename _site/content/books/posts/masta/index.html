@@ -107,12 +107,16 @@ cookieconsent.run({
 <link rel="stylesheet" href="../../../../styles.css">
 <meta property="og:title" content="MASTA — Mortality Analytics – Federica Gazzelloni">
 <meta property="og:description" content="A book in progress by Federica Gazzelloni and Sarah Cuschieri on mortality analytics and multi-cause attribution.">
+<meta property="og:image" content="https://federicagazzelloni.com/images/masta-cover.webp">
 <meta property="og:site_name" content="Federica Gazzelloni">
 <meta property="og:locale" content="en_US">
+<meta property="og:image:alt" content="Mortality Analytics book cover with two opposing profiles in navy and rust">
 <meta name="twitter:title" content="MASTA — Mortality Analytics – Federica Gazzelloni">
 <meta name="twitter:description" content="A book in progress by Federica Gazzelloni and Sarah Cuschieri on mortality analytics and multi-cause attribution.">
+<meta name="twitter:image" content="https://federicagazzelloni.com/images/masta-cover.webp">
 <meta name="twitter:creator" content="@fgazzelloni">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:image:alt" content="Mortality Analytics book cover with two opposing profiles in navy and rust">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://federicagazzelloni.com/content/books/posts/masta/">
 </head>
 
@@ -268,12 +272,32 @@ cookieconsent.run({
 </header>
 
 
-<p><span class="status-badge">Book in progress</span></p>
-<p><em>Mortality Analytics: Statistical Methods for Multi-Cause Attribution</em> is a book project by <strong>Federica Gazzelloni and Sarah Cuschieri</strong>.</p>
+<section class="book-feature" aria-label="About the book">
+  <img class="book-feature__cover" src="../../../../images/masta-cover.webp" width="640" height="960" decoding="async" alt="Mortality Analytics book cover with two opposing profiles in navy and rust">
+  <div>
+    <p><span class="status-badge">Book in progress</span></p>
+    <p><em>Mortality Analytics: Statistical Methods for Multi-Cause Attribution</em> is a book project by <strong>Federica Gazzelloni and Sarah Cuschieri</strong>.</p>
+  </div>
+</section>
 <section id="the-question-behind-the-book" class="level2">
 <h2 class="anchored" data-anchor-id="the-question-behind-the-book">The question behind the book</h2>
 <p>How can we study mortality when several causes contribute to a death? MASTA explores statistical methods for multi-cause attribution and the interpretation of mortality data.</p>
 <p>The project connects mortality analysis with questions about how deaths are recorded, how causes relate to one another, and what statistical methods can help us understand those relationships.</p>
+</section>
+<section id="how-we-build-the-book" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-build-the-book">How we build the book</h2>
+<p>We start with a question about how deaths are recorded or counted. As we develop a chapter, we trace the path from the original source to the table or figure the reader sees.</p>
+<ol type="1">
+<li><strong>Develop the question.</strong> We use <strong>Obsidian</strong> to collect reading notes, connect ideas across chapters and develop the manuscript outline.</li>
+<li><strong>Check the evidence.</strong> We read the original papers and data documentation and use <strong>Zotero</strong> to organise references and cite them in the book. A related systematic review follows its own protocol.</li>
+<li><strong>Build and check examples.</strong> We use <strong>R</strong> and <strong>Python</strong> to prepare data, run analyses and make tables and figures. <strong>Codex</strong> assists with drafting, coding and checks. We review the output against the sources.</li>
+<li><strong>Assemble the manuscript.</strong> We use <strong>Quarto</strong> to bring the chapters, references and figures together. <strong>Git</strong> and <strong>GitHub</strong> help us track changes as the book develops.</li>
+</ol>
+</section>
+<section id="how-we-organise-and-check-the-data" class="level2">
+<h2 class="anchored" data-anchor-id="how-we-organise-and-check-the-data">How we organise and check the data</h2>
+<p>We use a private, versioned dataset repository on <strong>Hugging Face</strong> for our working catalogue. It connects source records, links to original materials, and copies of selected supplements and tables. This lets us trace a table back to its source, identify the version an example used and check the conditions for reuse. <a href="https://huggingface.co/docs/hub/en/datasets-adding">Hugging Face dataset repositories</a></p>
+<p>For selected worked examples, we use <strong>Bitol’s Open Data Contract Standard</strong> to describe the input in a form that people can read and code can check. A table of death counts, for example, might have columns for year, age group and recorded cause. The data contract records what those columns mean, how missing values are represented and which fields identify each row. Our scripts check those rules before running the example. <a href="https://bitol.io/odcs/">Bitol’s Open Data Contract Standard</a></p>
 </section>
 <section id="try-the-companion-app" class="level2">
 <h2 class="anchored" data-anchor-id="try-the-companion-app">Try the companion app</h2>

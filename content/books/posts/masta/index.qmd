@@ -2,18 +2,41 @@
 title: "MASTA — Mortality Analytics"
 subtitle: "Statistical Methods for Multi-Cause Attribution"
 description: "A book in progress by Federica Gazzelloni and Sarah Cuschieri on mortality analytics and multi-cause attribution."
+image: /images/masta-cover.webp
+image-alt: "Mortality Analytics book cover with two opposing profiles in navy and rust"
 page-layout: article
 ---
 
-[Book in progress]{.status-badge}
-
-*Mortality Analytics: Statistical Methods for Multi-Cause Attribution* is a book project by **Federica Gazzelloni and Sarah Cuschieri**.
+```{=html}
+<section class="book-feature" aria-label="About the book">
+  <img class="book-feature__cover" src="../../../../images/masta-cover.webp" width="640" height="960" decoding="async" alt="Mortality Analytics book cover with two opposing profiles in navy and rust" />
+  <div>
+    <p><span class="status-badge">Book in progress</span></p>
+    <p><em>Mortality Analytics: Statistical Methods for Multi-Cause Attribution</em> is a book project by <strong>Federica Gazzelloni and Sarah Cuschieri</strong>.</p>
+  </div>
+</section>
+```
 
 ## The question behind the book
 
 How can we study mortality when several causes contribute to a death? MASTA explores statistical methods for multi-cause attribution and the interpretation of mortality data.
 
 The project connects mortality analysis with questions about how deaths are recorded, how causes relate to one another, and what statistical methods can help us understand those relationships.
+
+## How we build the book
+
+We start with a question about how deaths are recorded or counted. As we develop a chapter, we trace the path from the original source to the table or figure the reader sees.
+
+1. **Develop the question.** We use **Obsidian** to collect reading notes, connect ideas across chapters and develop the manuscript outline.
+2. **Check the evidence.** We read the original papers and data documentation and use **Zotero** to organise references and cite them in the book. A related systematic review follows its own protocol.
+3. **Build and check examples.** We use **R** and **Python** to prepare data, run analyses and make tables and figures. **Codex** assists with drafting, coding and checks. We review the output against the sources.
+4. **Assemble the manuscript.** We use **Quarto** to bring the chapters, references and figures together. **Git** and **GitHub** help us track changes as the book develops.
+
+## How we organise and check the data
+
+We use a private, versioned dataset repository on **Hugging Face** for our working catalogue. It connects source records, links to original materials, and copies of selected supplements and tables. This lets us trace a table back to its source, identify the version an example used and check the conditions for reuse. [Hugging Face dataset repositories](https://huggingface.co/docs/hub/en/datasets-adding)
+
+For selected worked examples, we use **Bitol’s Open Data Contract Standard** to describe the input in a form that people can read and code can check. A table of death counts, for example, might have columns for year, age group and recorded cause. The data contract records what those columns mean, how missing values are represented and which fields identify each row. Our scripts check those rules before running the example. [Bitol’s Open Data Contract Standard](https://bitol.io/odcs/)
 
 ## Try the companion app
 

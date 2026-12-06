@@ -8,7 +8,9 @@ Explore my books and their supporting materials. Access differs by title: HMSID 
 
 ::: {.portfolio-grid}
 ::: {.portfolio-card}
-[Published · Free online edition]{.status-badge}
+[Published · First edition · CRC Press]{.status-badge}
+
+<img class="book-feature__cover" src="../../images/book-cover.webp" width="380" height="520" loading="lazy" decoding="async" alt="Cover of Health Metrics and the Spread of Infectious Diseases by Federica Gazzelloni" />
 
 ## HMSID
 
@@ -21,6 +23,8 @@ Health metrics, machine learning, and spatial modelling with R. Find the book, c
 ::: {.portfolio-card}
 [Published · First edition · ACTEX]{.status-badge}
 
+<img class="book-feature__cover" src="../../images/cp2book_cover.png" width="772" height="1096" loading="lazy" decoding="async" alt="Cover of Mastering CP2: A Comprehensive Guide by Federica Gazzelloni" />
+
 ## Mastering CP2: A Comprehensive Guide
 
 **Actuarial modelling and supporting materials**
@@ -30,7 +34,9 @@ Published through ACTEX. Access will require sign-up and purchase; visit Actuari
 [CP2 & ACTEX access](posts/cp2/index.qmd){.book-button}
 :::
 ::: {.portfolio-card}
-[In progress]{.status-badge}
+[In progress · First edition · CRC Press]{.status-badge}
+
+<img class="book-feature__cover" src="../../images/masta-cover.webp" width="640" height="960" loading="lazy" decoding="async" alt="Mortality Analytics book cover with two opposing profiles in navy and rust" />
 
 ## MASTA
 

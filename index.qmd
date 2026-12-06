@@ -121,17 +121,17 @@ Tell us what you need to understand, measure or decide. We can check and analyse
 
 ## Books in progress and further reading
 
-::: {.portfolio-grid}
-::: {.portfolio-card}
-[Book in progress]{.status-badge}
-
-### MASTA — Mortality Analytics
-
-*Statistical Methods for Multi-Cause Attribution*, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?
-
-[Explore MASTA](content/books/posts/masta/index.qmd){.book-button}
-:::
-:::
+```{=html}
+<section class="book-feature" aria-labelledby="masta-mortality-analytics">
+  <img class="book-feature__cover" src="images/masta-cover.webp" width="640" height="960" loading="lazy" decoding="async" alt="Mortality Analytics book cover with two opposing profiles in navy and rust" />
+  <div>
+    <p><span class="status-badge">Book in progress</span></p>
+    <h3 id="masta-mortality-analytics">MASTA — Mortality Analytics</h3>
+    <p><em>Statistical Methods for Multi-Cause Attribution</em>, by Federica Gazzelloni and Sarah Cuschieri. How can we study mortality when several causes contribute to a death?</p>
+    <a class="book-button" href="content/books/posts/masta/">Explore MASTA</a>
+  </div>
+</section>
+```
 
 [Explore all books and resources](content/books/index.qmd){.home-text-link}
 
