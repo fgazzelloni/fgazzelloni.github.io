@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T18:29:00.864124+00:00",
-  "last_updated_at": "2026-12-08T18:29:00.864124+00:00",
+  "checked_at": "2026-12-09T11:24:52.055177+00:00",
+  "last_updated_at": "2026-12-09T11:24:52.055177+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,44 +24,44 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-08T18:29:00.864124+00:00",
-      "entries": 1448
+      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
+      "entries": 1450
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-08T18:29:00.864124+00:00",
+      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-08T18:29:00.864124+00:00",
+      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-08T18:29:00.864124+00:00",
+      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-08T18:29:00.864124+00:00",
+      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published_at": "2026-12-08T05:00:00+00:00",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_at": "2026-12-08T18:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published_at": "2026-12-05T09:00:00+00:00",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published_at": "2026-12-08T08:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
