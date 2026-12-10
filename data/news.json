@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T03:03:56.354440+00:00",
-  "last_updated_at": "2026-12-10T03:03:56.354440+00:00",
+  "checked_at": "2026-12-10T22:47:02.582459+00:00",
+  "last_updated_at": "2026-12-10T22:47:02.582459+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,62 +24,62 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
-      "entries": 1453
+      "last_success_at": "2026-12-10T22:47:02.582459+00:00",
+      "entries": 1457
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
+      "last_success_at": "2026-12-10T22:47:02.582459+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
+      "last_success_at": "2026-12-10T22:47:02.582459+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
+      "last_success_at": "2026-12-10T22:47:02.582459+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
+      "last_success_at": "2026-12-10T22:47:02.582459+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "published_at": "2026-12-09T18:00:00+00:00",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published_at": "2026-12-10T15:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "published_at": "2026-12-09T16:00:00+00:00",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published_at": "2026-12-10T14:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "Bias, discrimination, and fairness in AI – why actuaries matter",
-      "url": "https://actuary.eu/bias-discrimination-and-fairness-in-ai-why-actuaries-matter",
-      "published_at": "2026-12-08T10:35:18+00:00",
+      "title": "Shaping the future together",
+      "url": "https://actuary.eu/shaping-the-future-together",
+      "published_at": "2026-12-10T09:51:17+00:00",
       "source_id": "aae",
       "publisher": "Actuarial Association of Europe",
       "topic": "risk",
       "language": null
     },
     {
-      "title": "Understanding The Network of Interconnected Risks – interview with Jérôme Jean Haegeli",
-      "url": "https://actuary.eu/understanding-the-network-of-interconnected-risks-interview-with-jerome-jean-haegeli",
-      "published_at": "2026-12-03T08:30:15+00:00",
+      "title": "Bias, discrimination, and fairness in AI – why actuaries matter",
+      "url": "https://actuary.eu/bias-discrimination-and-fairness-in-ai-why-actuaries-matter",
+      "published_at": "2026-12-08T10:35:18+00:00",
       "source_id": "aae",
       "publisher": "Actuarial Association of Europe",
       "topic": "risk",
