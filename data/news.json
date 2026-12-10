@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T11:24:52.055177+00:00",
-  "last_updated_at": "2026-12-09T11:24:52.055177+00:00",
+  "checked_at": "2026-12-10T03:03:56.354440+00:00",
+  "last_updated_at": "2026-12-10T03:03:56.354440+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,44 +24,44 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
-      "entries": 1450
+      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
+      "entries": 1453
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
+      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
+      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
+      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-09T11:24:52.055177+00:00",
+      "last_success_at": "2026-12-10T03:03:56.354440+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_at": "2026-12-08T18:00:00+00:00",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_at": "2026-12-09T18:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published_at": "2026-12-08T08:00:00+00:00",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_at": "2026-12-09T16:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
