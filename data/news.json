@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-13T21:39:21.582749+00:00",
-  "last_updated_at": "2026-12-13T21:39:21.582749+00:00",
+  "checked_at": "2026-12-14T14:08:11.004756+00:00",
+  "last_updated_at": "2026-12-14T14:08:11.004756+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,27 +24,27 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-13T21:39:21.582749+00:00",
+      "last_success_at": "2026-12-14T14:08:11.004756+00:00",
       "entries": 1459
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-13T21:39:21.582749+00:00",
+      "last_success_at": "2026-12-14T14:08:11.004756+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-13T21:39:21.582749+00:00",
+      "last_success_at": "2026-12-14T14:08:11.004756+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-13T21:39:21.582749+00:00",
+      "last_success_at": "2026-12-14T14:08:11.004756+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-13T21:39:21.582749+00:00",
+      "last_success_at": "2026-12-14T14:08:11.004756+00:00",
       "entries": 10
     }
   },
@@ -68,18 +68,18 @@
       "language": null
     },
     {
-      "title": "Shaping the future together",
-      "url": "https://actuary.eu/shaping-the-future-together",
-      "published_at": "2026-12-10T09:51:17+00:00",
+      "title": "AAE submitted a response to the Commission’s European climate resilience and risk management – integrated framework",
+      "url": "https://actuary.eu/aae-submitted-a-response-to-the-commissions-european-climate-resilience-and-risk-management-integrated-framework",
+      "published_at": "2026-12-14T09:33:28+00:00",
       "source_id": "aae",
       "publisher": "Actuarial Association of Europe",
       "topic": "risk",
       "language": null
     },
     {
-      "title": "Bias, discrimination, and fairness in AI – why actuaries matter",
-      "url": "https://actuary.eu/bias-discrimination-and-fairness-in-ai-why-actuaries-matter",
-      "published_at": "2026-12-08T10:35:18+00:00",
+      "title": "Forever Chemicals, Long-Tail Liabilities (Part II)",
+      "url": "https://actuary.eu/forever-chemicals-long-tail-liabilities-part-ii",
+      "published_at": "2026-12-14T09:12:57+00:00",
       "source_id": "aae",
       "publisher": "Actuarial Association of Europe",
       "topic": "risk",
@@ -104,18 +104,18 @@
       "language": "Python"
     },
     {
-      "title": "Weekly respiratory virus update, week 49, December 2026",
-      "url": "https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-49-december-2026",
-      "published_at": "2026-12-11T14:08:47+00:00",
+      "title": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
+      "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+      "published_at": "2026-12-14T11:21:10+00:00",
       "source_id": "ecdc",
       "publisher": "European Centre for Disease Prevention and Control",
       "topic": "health",
       "language": null
     },
     {
-      "title": "Reporting protocol for zoonotic influenza virus",
-      "url": "https://www.ecdc.europa.eu/en/publications-data/zoonotic-influenza-virus-reporting-protocol",
-      "published_at": "2026-12-08T08:06:33+00:00",
+      "title": "Weekly respiratory virus update, week 49, December 2026",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-49-december-2026",
+      "published_at": "2026-12-11T14:08:47+00:00",
       "source_id": "ecdc",
       "publisher": "European Centre for Disease Prevention and Control",
       "topic": "health",
