@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T13:07:38.446101+00:00",
-  "last_updated_at": "2026-12-17T13:07:38.446101+00:00",
+  "checked_at": "2026-12-17T22:06:21.178755+00:00",
+  "last_updated_at": "2026-12-17T22:06:21.178755+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,44 +24,44 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-17T13:07:38.446101+00:00",
-      "entries": 1473
+      "last_success_at": "2026-12-17T22:06:21.178755+00:00",
+      "entries": 1474
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-17T13:07:38.446101+00:00",
+      "last_success_at": "2026-12-17T22:06:21.178755+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-17T13:07:38.446101+00:00",
+      "last_success_at": "2026-12-17T22:06:21.178755+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-17T13:07:38.446101+00:00",
+      "last_success_at": "2026-12-17T22:06:21.178755+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-17T13:07:38.446101+00:00",
+      "last_success_at": "2026-12-17T22:06:21.178755+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published_at": "2026-12-17T00:00:00+00:00",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published_at": "2026-12-16T00:00:00+00:00",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
