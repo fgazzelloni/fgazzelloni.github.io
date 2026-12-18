@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T12:47:39.331789+00:00",
-  "last_updated_at": "2026-12-18T12:47:39.331789+00:00",
+  "checked_at": "2026-12-18T21:59:44.003511+00:00",
+  "last_updated_at": "2026-12-18T21:59:44.003511+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,44 +24,44 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-18T12:47:39.331789+00:00",
-      "entries": 1474
+      "last_success_at": "2026-12-18T21:59:44.003511+00:00",
+      "entries": 1478
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-18T12:47:39.331789+00:00",
+      "last_success_at": "2026-12-18T21:59:44.003511+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-18T12:47:39.331789+00:00",
+      "last_success_at": "2026-12-18T21:59:44.003511+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-18T12:47:39.331789+00:00",
+      "last_success_at": "2026-12-18T21:59:44.003511+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-18T12:47:39.331789+00:00",
+      "last_success_at": "2026-12-18T21:59:44.003511+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "published_at": "2026-12-17T17:00:00+00:00",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published_at": "2026-12-17T00:00:00+00:00",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
@@ -104,18 +104,18 @@
       "language": "Python"
     },
     {
-      "title": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
-      "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
-      "published_at": "2026-12-14T11:21:10+00:00",
+      "title": "Weekly respiratory virus update, week 50, December 2026",
+      "url": "https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-50-december-2026",
+      "published_at": "2026-12-18T15:03:52+00:00",
       "source_id": "ecdc",
       "publisher": "European Centre for Disease Prevention and Control",
       "topic": "health",
       "language": null
     },
     {
-      "title": "Weekly respiratory virus update, week 49, December 2026",
-      "url": "https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-49-december-2026",
-      "published_at": "2026-12-11T14:08:47+00:00",
+      "title": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
+      "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-urges-preventive-measures-flu-and-other-respiratory-viruses-spread-across-europe",
+      "published_at": "2026-12-14T11:21:10+00:00",
       "source_id": "ecdc",
       "publisher": "European Centre for Disease Prevention and Control",
       "topic": "health",
