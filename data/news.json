@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T05:41:58.712814+00:00",
-  "last_updated_at": "2026-12-21T05:41:58.712814+00:00",
+  "checked_at": "2026-12-21T15:25:06.956360+00:00",
+  "last_updated_at": "2026-12-21T15:25:06.956360+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,44 +24,44 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-21T05:41:58.712814+00:00",
-      "entries": 1481
+      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
+      "entries": 1484
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-21T05:41:58.712814+00:00",
+      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-21T05:41:58.712814+00:00",
+      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-21T05:41:58.712814+00:00",
+      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-21T05:41:58.712814+00:00",
+      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_at": "2026-12-18T11:30:00+00:00",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_at": "2026-12-18T08:00:00+00:00",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T06:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
