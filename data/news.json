@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T15:25:06.956360+00:00",
-  "last_updated_at": "2026-12-21T15:25:06.956360+00:00",
+  "checked_at": "2026-12-22T00:37:43.724516+00:00",
+  "last_updated_at": "2026-12-22T00:37:43.724516+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,27 +24,27 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
-      "entries": 1484
+      "last_success_at": "2026-12-22T00:37:43.724516+00:00",
+      "entries": 1486
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
+      "last_success_at": "2026-12-22T00:37:43.724516+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
+      "last_success_at": "2026-12-22T00:37:43.724516+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
+      "last_success_at": "2026-12-22T00:37:43.724516+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-21T15:25:06.956360+00:00",
+      "last_success_at": "2026-12-22T00:37:43.724516+00:00",
       "entries": 10
     }
   },
@@ -86,18 +86,18 @@
       "language": null
     },
     {
-      "title": "Distribution-Free Analysis for Stratified Oneway Layouts",
-      "url": "https://blog.r-project.org/posts/free1way",
-      "published_at": "2026-11-07T00:00:00+00:00",
-      "source_id": "r-project",
-      "publisher": "The R Project",
-      "topic": "r-python",
-      "language": "R"
-    },
-    {
       "title": "Python 3.16.0 alpha 3 is now available",
       "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available",
       "published_at": "2026-12-15T00:00:00+00:00",
+      "source_id": "python",
+      "publisher": "Python Software Foundation",
+      "topic": "r-python",
+      "language": "Python"
+    },
+    {
+      "title": "Stable ABI for Free-Threaded Builds",
+      "url": "https://blog.python.org/2026/12/abi3t",
+      "published_at": "2026-12-14T00:00:00+00:00",
       "source_id": "python",
       "publisher": "Python Software Foundation",
       "topic": "r-python",
