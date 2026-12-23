@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T13:50:31.608810+00:00",
-  "last_updated_at": "2026-12-23T13:50:31.608810+00:00",
+  "checked_at": "2026-12-23T22:57:50.630407+00:00",
+  "last_updated_at": "2026-12-23T22:57:50.630407+00:00",
   "freshness_days": 45,
   "topics": [
     {
@@ -24,44 +24,44 @@
   "sources": {
     "openai": {
       "status": "ok",
-      "last_success_at": "2026-12-23T13:50:31.608810+00:00",
-      "entries": 1490
+      "last_success_at": "2026-12-23T22:57:50.630407+00:00",
+      "entries": 1491
     },
     "aae": {
       "status": "ok",
-      "last_success_at": "2026-12-23T13:50:31.608810+00:00",
+      "last_success_at": "2026-12-23T22:57:50.630407+00:00",
       "entries": 9
     },
     "r-project": {
       "status": "ok",
-      "last_success_at": "2026-12-23T13:50:31.608810+00:00",
+      "last_success_at": "2026-12-23T22:57:50.630407+00:00",
       "entries": 20
     },
     "python": {
       "status": "ok",
-      "last_success_at": "2026-12-23T13:50:31.608810+00:00",
+      "last_success_at": "2026-12-23T22:57:50.630407+00:00",
       "entries": 50
     },
     "ecdc": {
       "status": "ok",
-      "last_success_at": "2026-12-23T13:50:31.608810+00:00",
+      "last_success_at": "2026-12-23T22:57:50.630407+00:00",
       "entries": 10
     }
   },
   "items": [
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_at": "2026-12-22T19:00:00+00:00",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
       "language": null
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published_at": "2026-12-22T12:00:00+00:00",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00+00:00",
       "source_id": "openai",
       "publisher": "OpenAI",
       "topic": "ai",
